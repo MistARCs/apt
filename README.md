@@ -3,8 +3,8 @@
 Signed Debian packages of [MistARCs](https://github.com/MistARCs/code): the
 program and its plugins.
 
-> **Alpha / test channel.** MistARCs is in alpha. There are no packages here
-> yet; this repository is being set up. Do not rely on it for real data.
+> **Alpha / test channel.** MistARCs is in alpha: the packages here are
+> snapshots for testing. Do not rely on them for real data yet.
 
 ## Signing key
 
@@ -41,9 +41,26 @@ additional APT repositories "might break the security built into Tails";
 read its documentation first:
 <https://tails.net/doc/persistent_storage/additional_software/>.
 
-The exact steps for Tails (persistent source list, where the key lives,
-`tor+https` source) follow with the first package, once they are tested in
-Tails.
+Tested in Tails 7.19.1 (start Tails with an administration password, connect
+to Tor). In Tails only the desktop user `amnesia` may use Tor's SOCKS port,
+so the key is downloaded as amnesia; the source must be a real file under
+`/etc/apt/sources.list.d` (Tails checks every installation against it):
+
+```sh
+# as amnesia
+curl -fsS --socks5-hostname 127.0.0.1:9050 -o /tmp/mistarcs.asc \
+  https://mistarcs.github.io/apt/mistarcs-archive-keyring.asc
+gpg --show-keys /tmp/mistarcs.asc            # compare the fingerprint
+sudo install -d -m 0755 /etc/apt/keyrings
+sudo gpg --dearmor -o /etc/apt/keyrings/mistarcs.gpg /tmp/mistarcs.asc
+echo "deb [signed-by=/etc/apt/keyrings/mistarcs.gpg] tor+https://mistarcs.github.io/apt stable main" \
+  | sudo tee /etc/apt/sources.list.d/mistarcs.list
+sudo apt update && sudo apt install mistarcs
+```
+
+Without Persistent Storage this lasts until Tails shuts down. Keeping the
+source, the key and the package across restarts (Persistent Storage,
+Additional Software) is being tested.
 
 ## Layout
 
