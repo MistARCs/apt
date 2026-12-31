@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 31 Dec 2026 00:30:16 +0000
+Description: MistARCs (alpha test channel)
+Label: MistARCs
+Origin: MistARCs
+Suite: stable
+MD5Sum:
+ b3c5bfd073104b4ba9a96d6ea3ed2f09             1083 main/binary-amd64/Packages
+ a291c2076044dd5a97da147d910169f7              704 main/binary-amd64/Packages.gz
+SHA1:
+ 0a6c0c3dbc95b2b2409bbb810b9e0539d41674cc             1083 main/binary-amd64/Packages
+ b77e131ae638ff4c3f71daec528a3dab5de59efe              704 main/binary-amd64/Packages.gz
+SHA256:
+ ff31f76f29f6fbd1766b3aa5ef93880fff4a027826a2a258c938a02a9358522e             1083 main/binary-amd64/Packages
+ 00f1763a662ebedaf41f5767da9ff5b6529d99c4edcddb45fc08a8a305653ea2              704 main/binary-amd64/Packages.gz
+SHA512:
+ 4c45bafa508ad4374b4323135b1c780c4594585d93b3a8104138190b035292a7d4848bc17fc0ad3c65c645dc31b1a4181f5cac52a8bbcc144f1ab5ecdf181d84             1083 main/binary-amd64/Packages
+ a6f7c2e1739f1bad18744e141e60b7b2f09715de4a503d6896c3d6bd8037413dc068766087f152f5f66e2324955ff349648fdb11dba068754813e4eee053a40f              704 main/binary-amd64/Packages.gz
