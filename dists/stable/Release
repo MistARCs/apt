@@ -1,20 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Thu, 31 Dec 2026 00:30:16 +0000
+Date: Sat, 02 Jan 2027 13:08:06 +0000
 Description: MistARCs (alpha test channel)
 Label: MistARCs
 Origin: MistARCs
 Suite: stable
 MD5Sum:
- b3c5bfd073104b4ba9a96d6ea3ed2f09             1083 main/binary-amd64/Packages
- a291c2076044dd5a97da147d910169f7              704 main/binary-amd64/Packages.gz
+ af6a59cb6bd1acb99fa41f5a70ded9e5             1493 Release
+ 2c4857a7ce4b97ac029531acd5a9e916             2166 main/binary-amd64/Packages
+ 810f9faa254a5f90e8fc830c1ad6a598              928 main/binary-amd64/Packages.gz
 SHA1:
- 0a6c0c3dbc95b2b2409bbb810b9e0539d41674cc             1083 main/binary-amd64/Packages
- b77e131ae638ff4c3f71daec528a3dab5de59efe              704 main/binary-amd64/Packages.gz
+ 692a1e79208acbcbf49881cfdd2ae362c360580c             1493 Release
+ f67490e5c1ef44c647fdec13b6549b913303d243             2166 main/binary-amd64/Packages
+ d46799e707a4b54bec3f4b6e48b5d858a928e763              928 main/binary-amd64/Packages.gz
 SHA256:
- ff31f76f29f6fbd1766b3aa5ef93880fff4a027826a2a258c938a02a9358522e             1083 main/binary-amd64/Packages
- 00f1763a662ebedaf41f5767da9ff5b6529d99c4edcddb45fc08a8a305653ea2              704 main/binary-amd64/Packages.gz
+ 2959064a43019d1da487f5c7f6bfe0061f429651778258fe76193c009142f8f1             1493 Release
+ 957e5ba2cc9dcfd23de58fb59cc91fd82c7f25216ca9e505dfa0854388cbd7ca             2166 main/binary-amd64/Packages
+ ad4242af09bd86ed00050a956211556f6ff466b727ed0eb95bf9b35ea4519cc2              928 main/binary-amd64/Packages.gz
 SHA512:
- 4c45bafa508ad4374b4323135b1c780c4594585d93b3a8104138190b035292a7d4848bc17fc0ad3c65c645dc31b1a4181f5cac52a8bbcc144f1ab5ecdf181d84             1083 main/binary-amd64/Packages
- a6f7c2e1739f1bad18744e141e60b7b2f09715de4a503d6896c3d6bd8037413dc068766087f152f5f66e2324955ff349648fdb11dba068754813e4eee053a40f              704 main/binary-amd64/Packages.gz
+ d42429fda3c99e6bd9aab3c39a3470b4dde7794f5ac011d6626555d4dbe4cd6bc4e19b43579638a8a4330961c1f544d78fd99bd9da5c6fad20d93191f77b3e96             1493 Release
+ f04e0934acad67fab15dbdd91a8ed5e822f1974c8d6b5e9bd51c21c3adae88734dc56ff5c64977c7c4c767c5c133fc31f6344982fe735a4cc03aa7992070c48e             2166 main/binary-amd64/Packages
+ 759061853ce33d09b8bf5079d8b549f9bbfec52c838a3ad01ab01ab1dac6f7961a24a5d0e2ae9014162cd41bb42f11e8b5e8625ea51aeb788cd7fbb6f6406971              928 main/binary-amd64/Packages.gz

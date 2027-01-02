@@ -21,3 +21,26 @@ Description: zero-knowledge storage spread over many storages (alpha)
  Static program with the official plugins as WASM; runs on Debian, Ubuntu
  and Tails. Alpha: do not rely on it for real data yet.
 
+Package: mistarcs
+Architecture: amd64
+Version: 0.1.0~alpha.202701021249+gf2c4a75
+Priority: optional
+Section: utils
+Maintainer: MistARCs <https://github.com/MistARCs/code/issues>
+Installed-Size: 29144
+Suggests: tor, pcscd
+Filename: pool/main/m/mistarcs/mistarcs_0.1.0~alpha.202701021249+gf2c4a75_amd64.deb
+Size: 7078680
+MD5sum: 6ecc18dbb6295393bec035b397f801bb
+SHA1: 133088192d509ef266cefa4b37fcc54684dedc7d
+SHA256: 745794a5c8e06a9f5e4ff5d45659b1a3b22c3be7650ee2d94f2f0cccaff07171
+SHA512: 3c15036971739247c7368f9aa6bc1ba6ce084e5877b9a708e7f09f25ad72a1274b9a7c6fccd9fedc925278c86a0244fc5181b407f8e1609ea1e7562e5c0fea0e
+Homepage: https://github.com/MistARCs/code
+Description: zero-knowledge storage spread over many storages (alpha)
+ MistARCs encrypts files on this computer and spreads them, erasure coded,
+ over many storages (S3, WebDAV, SFTP, SMB, IMAP, cloud drives and more), so
+ that no single storage holds anything readable and some may fail.
+ .
+ Static program with the official plugins as WASM; runs on Debian, Ubuntu
+ and Tails. Alpha: do not rely on it for real data yet.
+
