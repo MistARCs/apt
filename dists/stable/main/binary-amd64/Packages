@@ -1,28 +1,5 @@
 Package: mistarcs
 Architecture: amd64
-Version: 0.1.0~alpha.202612310006+gd5acf85
-Priority: optional
-Section: utils
-Maintainer: MistARCs <https://github.com/MistARCs/code/issues>
-Installed-Size: 28732
-Suggests: tor, pcscd
-Filename: pool/main/m/mistarcs/mistarcs_0.1.0~alpha.202612310006+gd5acf85_amd64.deb
-Size: 6961324
-MD5sum: 25f2b0cca629a5458bfb0bb44afde151
-SHA1: 5348b1c18767bd79a40d46749aa95c5951716bda
-SHA256: 51ff5c5b9a4887e8331f7852bd62911564ee392b1602b1d6537494175c56f7b0
-SHA512: ca96f1dad61e5924fb217bbd4368f86b5edc63915e2e950239e6712a998900ad3ab1547a369deb6d58c1ec33c67b341014055fe28fa3326b61a8e5d9ac9aaa20
-Homepage: https://github.com/MistARCs/code
-Description: zero-knowledge storage spread over many storages (alpha)
- MistARCs encrypts files on this computer and spreads them, erasure coded,
- over many storages (S3, WebDAV, SFTP, SMB, IMAP, cloud drives and more), so
- that no single storage holds anything readable and some may fail.
- .
- Static program with the official plugins as WASM; runs on Debian, Ubuntu
- and Tails. Alpha: do not rely on it for real data yet.
-
-Package: mistarcs
-Architecture: amd64
 Version: 0.1.0~alpha.202701021249+gf2c4a75
 Priority: optional
 Section: utils
@@ -35,6 +12,52 @@ MD5sum: 6ecc18dbb6295393bec035b397f801bb
 SHA1: 133088192d509ef266cefa4b37fcc54684dedc7d
 SHA256: 745794a5c8e06a9f5e4ff5d45659b1a3b22c3be7650ee2d94f2f0cccaff07171
 SHA512: 3c15036971739247c7368f9aa6bc1ba6ce084e5877b9a708e7f09f25ad72a1274b9a7c6fccd9fedc925278c86a0244fc5181b407f8e1609ea1e7562e5c0fea0e
+Homepage: https://github.com/MistARCs/code
+Description: zero-knowledge storage spread over many storages (alpha)
+ MistARCs encrypts files on this computer and spreads them, erasure coded,
+ over many storages (S3, WebDAV, SFTP, SMB, IMAP, cloud drives and more), so
+ that no single storage holds anything readable and some may fail.
+ .
+ Static program with the official plugins as WASM; runs on Debian, Ubuntu
+ and Tails. Alpha: do not rely on it for real data yet.
+
+Package: mistarcs
+Architecture: amd64
+Version: 0.1.0~alpha.202701021318+g456223b
+Priority: optional
+Section: utils
+Maintainer: MistARCs <https://github.com/MistARCs/code/issues>
+Installed-Size: 29144
+Suggests: tor, pcscd
+Filename: pool/main/m/mistarcs/mistarcs_0.1.0~alpha.202701021318+g456223b_amd64.deb
+Size: 7080744
+MD5sum: d21a0dca11d0e360f3e7166425ecfd36
+SHA1: 556419917d80fad3092b4820df4245c1c31db911
+SHA256: 3ffee5d3862f9d9b9090d8e0841d37ae53ac20f2748fce9b65233fbeca5d4e05
+SHA512: 426bcc08fce492287e6ee8678d510d0ec8f09db1d22cbf279e3d4709082743916387e92aeac5fdf156fd37e86c4914e1bde2bc66765cdb18d2ac62761a2681f7
+Homepage: https://github.com/MistARCs/code
+Description: zero-knowledge storage spread over many storages (alpha)
+ MistARCs encrypts files on this computer and spreads them, erasure coded,
+ over many storages (S3, WebDAV, SFTP, SMB, IMAP, cloud drives and more), so
+ that no single storage holds anything readable and some may fail.
+ .
+ Static program with the official plugins as WASM; runs on Debian, Ubuntu
+ and Tails. Alpha: do not rely on it for real data yet.
+
+Package: mistarcs
+Architecture: amd64
+Version: 0.1.1~alpha.202701021346+gfb5622c
+Priority: optional
+Section: utils
+Maintainer: MistARCs <https://github.com/MistARCs/code/issues>
+Installed-Size: 29140
+Suggests: tor, pcscd
+Filename: pool/main/m/mistarcs/mistarcs_0.1.1~alpha.202701021346+gfb5622c_amd64.deb
+Size: 7074168
+MD5sum: 200c5036378264fd264294580a55c2c4
+SHA1: 45afdbd095bc0489fe218c3de11b7c20244eebb0
+SHA256: cb3e2020f538e1122605088d1422c133ac090cc46243018025bdb41e9948804a
+SHA512: 2302d52e6c698e14cf94ac591eac1dc30fb5d12b58034b6bc502a21724b6decbd30c4e223a0636dc4f3aa76d2fa41ba747de13ec2edb99bd0216ee4e7f0bb3d6
 Homepage: https://github.com/MistARCs/code
 Description: zero-knowledge storage spread over many storages (alpha)
  MistARCs encrypts files on this computer and spreads them, erasure coded,

@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 02 Jan 2027 13:08:06 +0000
+Date: Sat, 02 Jan 2027 14:01:44 +0000
 Description: MistARCs (alpha test channel)
 Label: MistARCs
 Origin: MistARCs
 Suite: stable
 MD5Sum:
- af6a59cb6bd1acb99fa41f5a70ded9e5             1493 Release
- 2c4857a7ce4b97ac029531acd5a9e916             2166 main/binary-amd64/Packages
- 810f9faa254a5f90e8fc830c1ad6a598              928 main/binary-amd64/Packages.gz
+ 8e0dd2f425342b924fba66f6bac412ac             1493 Release
+ dc52c8cd248c59806bfe4e322baa70be             3249 main/binary-amd64/Packages
+ a5d0bbfc298fe243c1d80960db7a118a             1129 main/binary-amd64/Packages.gz
 SHA1:
- 692a1e79208acbcbf49881cfdd2ae362c360580c             1493 Release
- f67490e5c1ef44c647fdec13b6549b913303d243             2166 main/binary-amd64/Packages
- d46799e707a4b54bec3f4b6e48b5d858a928e763              928 main/binary-amd64/Packages.gz
+ f13ab9e23c3d0ec3c3216dea737ed24808d18a36             1493 Release
+ 851ba232d39c75705f43ae522b325894225ca6d1             3249 main/binary-amd64/Packages
+ 3cf49bdd2c186c24338a3a0613db5d7307c7aeac             1129 main/binary-amd64/Packages.gz
 SHA256:
- 2959064a43019d1da487f5c7f6bfe0061f429651778258fe76193c009142f8f1             1493 Release
- 957e5ba2cc9dcfd23de58fb59cc91fd82c7f25216ca9e505dfa0854388cbd7ca             2166 main/binary-amd64/Packages
- ad4242af09bd86ed00050a956211556f6ff466b727ed0eb95bf9b35ea4519cc2              928 main/binary-amd64/Packages.gz
+ 6bf6934c6b5c895fa911d8330ac7d8a2623e3df566dda15815bbc39bb1316200             1493 Release
+ 4e456e9ee74651be8e5199254f22d0c1a024daf670f1dbf6b73725cbdb7c7c1c             3249 main/binary-amd64/Packages
+ 5fe4eff1c45f9b22cf6e906ccab849411bceed7d5e84229268415a4d17f0e758             1129 main/binary-amd64/Packages.gz
 SHA512:
- d42429fda3c99e6bd9aab3c39a3470b4dde7794f5ac011d6626555d4dbe4cd6bc4e19b43579638a8a4330961c1f544d78fd99bd9da5c6fad20d93191f77b3e96             1493 Release
- f04e0934acad67fab15dbdd91a8ed5e822f1974c8d6b5e9bd51c21c3adae88734dc56ff5c64977c7c4c767c5c133fc31f6344982fe735a4cc03aa7992070c48e             2166 main/binary-amd64/Packages
- 759061853ce33d09b8bf5079d8b549f9bbfec52c838a3ad01ab01ab1dac6f7961a24a5d0e2ae9014162cd41bb42f11e8b5e8625ea51aeb788cd7fbb6f6406971              928 main/binary-amd64/Packages.gz
+ 0e8157879e91351c7f807ea18f526cb0d6e2ceff94d6da07ed6db723a8ecd55ad816c538493e6f119b5ac9864017deec75c80931512fe619e352489363e1ce66             1493 Release
+ fb690f6b991cdb9d9f63f6cc7eee54a799f8cc98341fb6ddb32c86ec79e636e7f29c6cb143ed4d474b80f3bfc939a327a57c94970b7d12436f555261c1d1a621             3249 main/binary-amd64/Packages
+ e96b93be2ba71d89078021907bfcf1470f2d24bac646a0e79c4d5dd5841cc106539016954e2dbe299947738f08e17193e7cf9b2060a18b46f89a6e65f35d85ab             1129 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS0U7JTwd3gDz2/bOvG9DfKw1/VmQUCazj2tgAKCRDG9DfKw1/V
-mavPAQDPLccllSooZq10aexMsJzE3xEMsYVovNjTSkK+snH8YAD8CBSJdsm6MOGr
-bw4qO2QS1f3t6u2wngQlsZU57Tae4Qg=
-=Nhei
+iHUEARYKAB0WIQS0U7JTwd3gDz2/bOvG9DfKw1/VmQUCazkDSAAKCRDG9DfKw1/V
+mYXAAP9ujYI+poaYwMAMY4p2zJ0P8niTv1MT6Y8+XlqJ8x5YtAD/UJGVSnyDe0pT
+REd+8++XIBxK2S7ywG2yLdrazqRIfgE=
+=0w3t
 -----END PGP SIGNATURE-----
